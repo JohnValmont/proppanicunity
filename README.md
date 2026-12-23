@@ -1,7 +1,8 @@
 # Prop Panic live content
 
-Whatever is merged into `main` here reaches players the next time they open the game or return to its lobby. No new APK or AAB is needed.
-A change takes about five minutes to show up, because GitHub keeps copies for that long.
+Whatever is pushed or merged into `main` here shows up by itself in players' games. No new APK or AAB, and nothing for players to download or tap.
+A game that is open looks for changes every minute and a half, so most show up within one to three minutes. Sounds and music change right away, even in a fight. Everything else changes when the player is on the lobby screen.
+Without a connection the game keeps what it has. On shared networks where GitHub limits requests, a change can take up to about ten minutes.
 
 ## What you can change
 
