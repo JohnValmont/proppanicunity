@@ -1,0 +1,312 @@
+{
+  "whatsNew": [
+    {
+      "id": "3.0.0",
+      "title": "Under new management",
+      "date": "24 Dec 2026",
+      "lines": [
+        "A new shop: neon, brick and far too much furniture",
+        "Nine fighters, three rounds, most stars wins",
+        "Hide inside an object to heal, then bite whoever comes close",
+        "Catch a throw and send it straight back",
+        "Hats, paint, trims and moves in the locker",
+        "Three new jobs every day"
+      ]
+    }
+  ],
+  "rules": {
+    "roundSeconds": 120,
+    "frenzySeconds": 25,
+    "hearts": 3,
+    "objectsAtStart": 84,
+    "deliveryWhenBelow": 26,
+    "objectsPerDelivery": 18,
+    "damage": [
+      1,
+      1,
+      2
+    ],
+    "throwSpeed": [
+      18.5,
+      16.0,
+      13.5
+    ],
+    "carrySpeed": [
+      1.0,
+      0.9,
+      0.74
+    ]
+  },
+  "rewards": {
+    "coinBoost": 1,
+    "finish": 15,
+    "first": 15,
+    "second": 10,
+    "third": 5,
+    "job": 30,
+    "allJobs": 30,
+    "threeNights": 100,
+    "fiveNights": 150,
+    "levelUp": 50,
+    "fullPayGames": 15
+  },
+  "sound": {
+    "music": 1,
+    "effects": 1,
+    "announcer": 1,
+    "levels": {}
+  },
+  "words": {},
+  "fighters": [
+    {
+      "id": "sheru",
+      "name": "Sheru Bhai",
+      "line": "Runs the night. Owns the tuxedo.",
+      "price": 0,
+      "color": "FFB347"
+    },
+    {
+      "id": "kiri",
+      "name": "Kiri",
+      "line": "Throws first, reads the label later.",
+      "price": 0,
+      "color": "FF5A2E"
+    },
+    {
+      "id": "moth",
+      "name": "Moth",
+      "line": "Heard you coming two aisles ago.",
+      "price": 0,
+      "color": "9B6BFF"
+    },
+    {
+      "id": "cinder",
+      "name": "Cinder",
+      "line": "Never lost an argument. Or a chair fight.",
+      "price": 1200,
+      "color": "FF8A1F"
+    },
+    {
+      "id": "croak",
+      "name": "Croak",
+      "line": "Doctor of physics. Mostly gravity.",
+      "price": 2400,
+      "color": "4BD06A"
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "line": "On the case. Also behind you.",
+      "price": 3600,
+      "color": "D8B07A"
+    },
+    {
+      "id": "raiko",
+      "name": "Raiko",
+      "line": "Coming to the shop.",
+      "price": -1,
+      "color": "3D7BFF"
+    },
+    {
+      "id": "snowdrop",
+      "name": "Snowdrop",
+      "line": "Cute until the bell rings.",
+      "price": 4800,
+      "color": "FF5C9E"
+    },
+    {
+      "id": "riff",
+      "name": "Captain Riff",
+      "line": "Coming to the shop.",
+      "price": -1,
+      "color": "FFC23D"
+    }
+  ],
+  "hats": [
+    {
+      "id": "hat_beanie",
+      "name": "Beanie",
+      "price": 600
+    },
+    {
+      "id": "hat_cowboy",
+      "name": "Cowboy",
+      "price": 600
+    },
+    {
+      "id": "hat_top",
+      "name": "Top Hat",
+      "price": 600
+    },
+    {
+      "id": "hat_viking",
+      "name": "Viking",
+      "price": 600
+    },
+    {
+      "id": "hat_chef",
+      "name": "Chef",
+      "price": 600
+    },
+    {
+      "id": "hat_cone",
+      "name": "Road Cone",
+      "price": 600
+    },
+    {
+      "id": "hat_horns",
+      "name": "Horns",
+      "price": 600
+    },
+    {
+      "id": "hat_donut",
+      "name": "Donut",
+      "price": 600
+    }
+  ],
+  "paints": [
+    {
+      "id": "original",
+      "name": "Original",
+      "price": 0,
+      "hue": 0.0,
+      "color": "FFF4E0"
+    },
+    {
+      "id": "toxic",
+      "name": "Toxic",
+      "price": 200,
+      "hue": 0.28,
+      "color": "8BE84A"
+    },
+    {
+      "id": "deep_sea",
+      "name": "Deep Sea",
+      "price": 200,
+      "hue": 0.5,
+      "color": "2FC7C0"
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "price": 200,
+      "hue": 0.62,
+      "color": "4A6BFF"
+    },
+    {
+      "id": "royal",
+      "name": "Royal",
+      "price": 200,
+      "hue": 0.76,
+      "color": "A85BFF"
+    },
+    {
+      "id": "hot_pink",
+      "name": "Hot Pink",
+      "price": 200,
+      "hue": 0.9,
+      "color": "FF4FA0"
+    }
+  ],
+  "moves": [
+    {
+      "id": "fist_pump",
+      "name": "Fist Pump",
+      "price": 0
+    },
+    {
+      "id": "the_strut",
+      "name": "The Strut",
+      "price": 300
+    },
+    {
+      "id": "hands_up",
+      "name": "Hands Up",
+      "price": 300
+    },
+    {
+      "id": "tornado",
+      "name": "Tornado",
+      "price": 500
+    },
+    {
+      "id": "shadow_box",
+      "name": "Shadow Box",
+      "price": 500
+    }
+  ],
+  "jobs": [
+    {
+      "text": "Knock out {0} fighters",
+      "goal": 6,
+      "kind": 0
+    },
+    {
+      "text": "Land {0} hits",
+      "goal": 14,
+      "kind": 1
+    },
+    {
+      "text": "Throw {0} objects",
+      "goal": 40,
+      "kind": 2
+    },
+    {
+      "text": "Catch {0} throws",
+      "goal": 2,
+      "kind": 3
+    },
+    {
+      "text": "Bite {0} people while hidden",
+      "goal": 2,
+      "kind": 4
+    },
+    {
+      "text": "Finish {0} fights",
+      "goal": 3,
+      "kind": 5
+    },
+    {
+      "text": "Finish in the top three {0} times",
+      "goal": 2,
+      "kind": 6
+    },
+    {
+      "text": "Dance after {0} knockouts",
+      "goal": 2,
+      "kind": 7
+    },
+    {
+      "text": "Win {0} medals",
+      "goal": 4,
+      "kind": 8
+    },
+    {
+      "text": "Knock out the leader {0} times",
+      "goal": 2,
+      "kind": 9
+    }
+  ],
+  "botNames": [
+    "Late Fee",
+    "Two Tone",
+    "Ringside",
+    "Mister Hex",
+    "Dead Stock",
+    "Loose Change",
+    "Cold Brew",
+    "Night Bus",
+    "Sidewinder",
+    "No Refunds",
+    "Low Battery",
+    "Velvet Hammer",
+    "Third Shift",
+    "Bad Receipt",
+    "Static",
+    "Haggle",
+    "Copper",
+    "Overtime",
+    "Pocket Ace",
+    "Final Notice"
+  ]
+}

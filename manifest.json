@@ -1,0 +1,11 @@
+{
+ "id": "a6383bc33c8e",
+ "needs": 1,
+ "files": [
+  {
+   "path": "game.json",
+   "sha256": "6a89129b089d456d1ed50bf71f44b782a1e6a80051e1e17b52fbd5308d6759df",
+   "size": 5614
+  }
+ ]
+}
