@@ -66,6 +66,8 @@ def settings():
     if old and news and g != old and old.get("whatsNew") and news[0].get("id") == old["whatsNew"][0].get("id"): print("NOTE  no new whatsNew entry on top, so players won't be told about this update")
     for j in g.get("jobs", []):
         if "{0}" not in j.get("text", "") or not isinstance(j.get("goal"), int) or j.get("kind") not in range(10): bad.append(f"game.json: job '{j.get('text')}' needs {{0}} in its text, a whole goal and a kind from 0 to 9")
+    server = g.get("online", {}).get("server", "")
+    if server and not re.fullmatch(r"wss://[A-Za-z0-9.-]+/play", server): bad.append("game.json: online.server must look like wss://address/play, or be empty to switch online play off")
     for k, lo, hi in (("roundSeconds", 30, 600), ("hearts", 1, 3), ("objectsAtStart", 20, 120)):
         v = g.get("rules", {}).get(k, lo)
         if not isinstance(v, (int, float)) or not lo <= v <= hi: bad.append(f"game.json: rules.{k} must be from {lo} to {hi}")

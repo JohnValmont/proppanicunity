@@ -10,6 +10,7 @@ Without a connection the game keeps what it has. On shared networks where GitHub
 |---|---|
 | Prices, rewards, double-coin events, jobs, round length, damage, throw speed | `game.json` |
 | Names, descriptions, any fixed text on screen (`"words": {"FIGHT": "BRAWL"}`) | `game.json` |
+| Online play: `online.server` is the match server. Empty (`""`) switches online play off, and every fight then runs on the phone | `game.json` |
 | The **What's New** screen (`whatsNew`) | `game.json` |
 | Put a "coming soon" fighter on sale: change its price from `-1` | `game.json` |
 | Replace a sound: a file with the same name, such as `star.ogg` | `sounds/` |
